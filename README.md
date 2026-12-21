@@ -10,8 +10,6 @@ sandbox
 
 Dummy project to test various aspects of github / gitlab / bitbucket and integrations with it (e.g. Netlify).
 
-Testing [abuse of relative links to link to issues](http://stackoverflow.com/a/20829706/239657): [#1](/../../issues/1).
-
 ## markdown
 
 On Github Pages, README processed by Jekyll into https://cben.github.io/sandbox/README. 
@@ -38,6 +36,10 @@ compare formatting to regular list:
     Inner paragraph
     
   Outer paragraph
+
+Relative link to [jupyter_notebook/](jupyter_notebook/) dir.  But omitted target [json/][] won't work (without a `[json/]: ...` target)?
+
+Testing [abuse of relative links to link to issues](http://stackoverflow.com/a/20829706/239657): [#1](/../../issues/1).
 
 ## Math
 
