@@ -43,18 +43,6 @@ Testing [abuse of relative links to link to issues](http://stackoverflow.com/a/2
 
 ## Math
 
-MathJax loaded in output via Jekyll template `_layouts/default.html`.
-
-Delimiters [recognized by kramdown](http://kramdown.gettalong.org/syntax.html#math-blocks):
-
-inline $$ \frac{kram}{down} \sum_0^\infty $$ text.
-
-$$ \frac{kram}{down} \sum_0^\infty $$
-
-The second is display math because it occurs alone in a block.
-
-See also <katex.md> -> https://cben.github.io/sandbox/katex for using KaTeX instead of MathJax.
-
 ### Gitlab syntaxes
 
 inline $`\frac{git}{lab} \sum_0^\infty`$ text.
@@ -65,6 +53,11 @@ inline $`\frac{git}{lab} \sum_0^\infty`$ text.
 ```math
 \frac{git}{lab} \sum_0^\infty
 ```
+
+- fenced block within list?
+  ```math
+  \frac{git}{lab} \sum_0^\infty
+  ```
 
 ### GitHub Single-dollar math?
 
@@ -84,6 +77,23 @@ dollars alone:
 
 $$ g^h $$
 ```
+
+#### testing support in [GitHub issues](https://github.com/cben/sandbox/issues/16)
+#### testing support in [GitLab issues](https://gitlab.com/cben/sandbox/-/work_items/3)
+
+### GitHub Pages kramdown
+
+MathJax loaded in output via Jekyll template `_layouts/default.html`.
+
+Delimiters [recognized by kramdown](http://kramdown.gettalong.org/syntax.html#math-blocks):
+
+inline $$ \frac{kram}{down} \sum_0^\infty $$ text.
+
+$$ \frac{kram}{down} \sum_0^\infty $$
+
+The second is display math because it occurs alone in a block.
+
+See also <katex.md> -> https://cben.github.io/sandbox/katex for using KaTeX instead of MathJax.
 
 ## Mermaid — mostly works in both GitHub & GitLab
 
